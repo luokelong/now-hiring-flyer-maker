@@ -1,0 +1,8 @@
+{
+  "name": "Now Hiring Flyer Maker",
+  "description": "Customize company banner, headline, open roles, contact & styles on printable 100% vector US Letter and A4 hiring flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
