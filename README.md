@@ -1,5 +1,8 @@
 # Now Hiring Flyer Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize company banner, headline, open roles, contact & styles
 
 Create eye-catching, print-ready hiring posters and counter handouts in seconds—right from your browser, with no design software required. **Now Hiring Flyer Maker** pairs bold studio poster typography, playful sparkle accents, and a crisp vector megaphone illustration with customizable job details, instant US Letter and A4 paper switching, Full-Page or 2-Up Half-Page layouts, and sharp 100% vector PDF output.
